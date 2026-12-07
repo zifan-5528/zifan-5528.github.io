@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Ph.D. student at KTH Royal Institute of Technology
+subtitle: Ph.D. thesis defended at KTH Royal Institute of Technology
 
 profile:
   align: right
@@ -33,7 +33,11 @@ Put your address / P.O. box / other info right below your picture. You can also 
 
 Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them. -->
 
-I am a final-year Ph.D. student affiliated with Division of Decision and Control Systems (DCS) at KTH Royal Institute of Technology. I am fortunate to jointly work with [Prof. Karl H. Johansson](https://people.kth.se/~kallej/) at KTH and [Prof. Michael M. Zavlanos](https://www.michaelmzavlanos.org/) at Duke University.
+I have successfully defended my Ph.D. thesis at the Division of Decision and Control Systems (DCS), KTH Royal Institute of Technology. During my Ph.D., I was fortunate to work jointly with [Prof. Karl H. Johansson](https://people.kth.se/~kallej/) at KTH and [Prof. Michael M. Zavlanos](https://www.michaelmzavlanos.org/) at Duke University.
+
+<p class="job-market-notice">
+  <strong>I am on the job market!</strong> Please feel free to <a href="mailto:zifanw@kth.se">contact me</a> about opportunities.
+</p>
 
 From January to April 2026, I was visiting Learning & Adaptive Systems Group at ETH Zurich, hosted by [Prof. Andreas Krause](https://las.inf.ethz.ch/krausea). Prior to my PhD, I received both the master and bachelor degrees at Honors School of Harbin Institute of Technology.
 
@@ -206,6 +210,19 @@ My research centers on optimization over probability distributions, at the inter
 </section>
 
 <style>
+  .job-market-notice {
+    margin: 1.25rem 0;
+    line-height: 1.6;
+  }
+
+  .job-market-notice strong {
+    color: #c92a2a !important;
+  }
+
+  html[data-theme="dark"] .job-market-notice strong {
+    color: #ff8585 !important;
+  }
+
   .research-map {
     clear: both;
     margin: 2.75rem 0 2.25rem;
