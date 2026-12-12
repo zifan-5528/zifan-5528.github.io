@@ -164,13 +164,13 @@ My research centers on optimization over probability distributions, at the inter
           <div class="research-map__topic">
             <h3>Constrained Generative Models</h3>
             <ul>
-              <li> CCFO</li>
+              <li><a href="https://arxiv.org/abs/2612.05770">CCFO</a></li>
             </ul>
           </div>
           <div class="research-map__topic">
             <h3>Robust generation under distribution shifts</h3>
             <ul>
-              <li> GDRGO</li>
+              <li><a href="https://arxiv.org/abs/2602.16796">GDRGO</a></li>
             </ul>
           </div>
         </div>
@@ -187,8 +187,8 @@ My research centers on optimization over probability distributions, at the inter
           <h3>Scientific Discovery</h3>
           <ul>
             <li><a href="https://arxiv.org/abs/2602.16796">Tail-Aware Flow Fine-Tuning</a></li>
-            <li> CCFO </li>
-            <li> GDRGO </li>
+            <li><a href="https://arxiv.org/abs/2612.05770">CCFO</a></li>
+            <li><a href="https://arxiv.org/abs/2602.16796">GDRGO</a></li>
           </ul>
         </div>
         <div class="research-map__topic">
